@@ -84,7 +84,7 @@ app.delete("/chats/:id",  async(req, res ) => {
  })
 
 app.get("/", (req, res) => {
-  res.send("Working root");
+  res.redirect("/chats");
 });
 
 app.listen(port, () => {
